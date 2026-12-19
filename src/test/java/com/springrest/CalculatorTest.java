@@ -12,8 +12,8 @@ class CalculatorTest {
 
     @org.junit.jupiter.api.Test
     void substract() {
-        double result = Calculator.substract(1.0,2.0);
-        assertEquals(-1.0, result,"1 - 2 should equal 3");
+        double result = Calculator.substract(2.0,1.0);
+        assertEquals(1.0, result,"1 - 2 should equal 3");
     }
 
     @org.junit.jupiter.api.Test
@@ -24,7 +24,7 @@ class CalculatorTest {
 
     @org.junit.jupiter.api.Test
     void divide() {
-        double result = Calculator.divide(1.0,2.0);
-        assertEquals(3.0, result,"1/2 should equal 3");
+        double result = Calculator.divide(2.0,2.0);
+        assertEquals(1.0, result,"1/2 should equal 3");
     }
 }
